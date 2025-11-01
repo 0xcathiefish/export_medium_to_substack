@@ -1,0 +1,47 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:cc="http://cyber.law.harvard.edu/rss/creativeCommonsRssModule.html" version="2.0">
+<channel>
+<title>
+<![CDATA[ N8N Instances - Medium ]]>
+</title>
+<description>
+<![CDATA[ N8N 自动实例 - Medium ]]>
+</description>
+<link>https://n8n.cathiefish.art?source=rss----381bac2a57d6---4</link>
+<image>
+<url>https://cdn-images-1.medium.com/proxy/1*TGH72Nnw24QL3iV9IOm4VA.png</url>
+<title>N8N Instances - Medium</title>
+<link>https://n8n.cathiefish.art?source=rss----381bac2a57d6---4</link>
+</image>
+<generator>Medium</generator>
+<lastBuildDate>Sat, 01 Nov 2025 05:28:41 GMT</lastBuildDate>
+<atom:link href="https://n8n.cathiefish.art/feed" rel="self" type="application/rss+xml"/>
+<webMaster>
+<![CDATA[ yourfriends@medium.com ]]>
+</webMaster>
+<atom:link href="http://medium.superfeedr.com" rel="hub"/>
+<item>
+<title>
+<![CDATA[ N8N Instances: Tradingview-snapshot ]]>
+</title>
+<link>https://n8n.cathiefish.art/n8n-instances-tradingview-snapshot-3387db4dbff3?source=rss----381bac2a57d6---4</link>
+<guid isPermaLink="false">https://medium.com/p/3387db4dbff3</guid>
+<category>
+<![CDATA[ n8n ]]>
+</category>
+<category>
+<![CDATA[ n8n-workflow ]]>
+</category>
+<category>
+<![CDATA[ tradingview ]]>
+</category>
+<dc:creator>
+<![CDATA[ Cathiefish ]]>
+</dc:creator>
+<pubDate>Sun, 07 Sep 2025 02:51:22 GMT</pubDate>
+<atom:updated>2025-09-07T02:51:22.436Z</atom:updated>
+<content:encoded>
+<![CDATA[ <p>Tradingview 自动截图 部署</p><p>Chart-IMG Rate limit太多，导致很难大范围使用，但是最关键的问题是，Chart-IMG 不会加载我的图表上做的<strong>标记</strong>，一些关键位置一些区间的标记，这个就很麻烦</p><figure><img alt="" src="https://cdn-images-1.medium.com/max/875/0*zLXhXeMrOWpMxof8.png" /></figure><p>所幸github找到一个，可以登录Tradingview账号，然后调用官方网站右上角的截图功能获取截图的rep</p><ul><li><a href="https://github.com/ertugrul59/tradingview-chart-mcp">GitHub - ertugrul59/tradingview-chart-mcp</a></li><li><a href="https://github.com/0xcathiefish/tradingview-snapshot">GitHub - 0xcathiefish/tradingview-snapshot: Add HTTP API support</a></li></ul><img src="https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=3387db4dbff3" width="1" height="1" alt=""><hr><p><a href="https://n8n.cathiefish.art/n8n-instances-tradingview-snapshot-3387db4dbff3">N8N Instances: Tradingview-snapshot</a> was originally published in <a href="https://n8n.cathiefish.art">N8N Instances</a> on Medium, where people are continuing the conversation by highlighting and responding to this story.</p> ]]>
+</content:encoded>
+</item>
+</channel>
+</rss>
